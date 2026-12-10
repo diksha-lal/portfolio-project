@@ -53,6 +53,24 @@ the following form: YYYY.0M.0D.
 
 - Implemented the nested `Song` interface as a private record, so songs are immutable
 
+## 2026.12.09
+
+### Added
+
+- Designed tests for `MusicPlaylist` component
+- Designed two use cases: `PartyQueue` and `SongChart`
+
+### Updated
+
+- Rewrote the README
+
+## 2026.12.09 - Part 6
+
+### Added
+
+- Designed test suite for `MusicPlaylist` component
+- Designed two use cases: `PartyQueue` and `SongChart`
+
 [unreleased]: https://github.com/jrg94/portfolio-project/compare/v2026.07.06...HEAD
 [2026.07.06]: https://github.com/jrg94/portfolio-project/compare/v2026.01.07...v2026.07.06
 [2026.01.07]: https://github.com/jrg94/portfolio-project/compare/v2025.08.21...v2026.01.07
