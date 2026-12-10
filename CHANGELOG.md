@@ -30,6 +30,18 @@ the following form: YYYY.0M.0D.
 
 - Changed design to include MusicPlaylistDemo and MusicPlaylistKernel
 
+## 2026.12.09
+
+### Added
+
+- Designed abstract class `MusicPlaylistSecondary` for `MusicPlaylist` component
+- Implemented all secondary methods using only kernel methods to work with any kernel implementation
+- Added `equals`, `hashCode`, and `toString` so playlists can be compared and printed
+
+### Updated
+
+- Added assertions to check method preconditions, following design by contract
+
 [unreleased]: https://github.com/jrg94/portfolio-project/compare/v2026.07.06...HEAD
 [2026.07.06]: https://github.com/jrg94/portfolio-project/compare/v2026.01.07...v2026.07.06
 [2026.01.07]: https://github.com/jrg94/portfolio-project/compare/v2025.08.21...v2026.01.07
