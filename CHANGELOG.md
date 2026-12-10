@@ -42,6 +42,17 @@ the following form: YYYY.0M.0D.
 
 - Added assertions to check method preconditions, following design by contract
 
+## 2026.12.09
+
+### Added
+
+- Designed kernel implementation `MusicPlaylist1L` for `MusicPlaylist` component
+- Added a convention and correspondence for an `ArrayList` representation
+
+### Updated
+
+- Implemented the nested `Song` interface as a private record, so songs are immutable
+
 [unreleased]: https://github.com/jrg94/portfolio-project/compare/v2026.07.06...HEAD
 [2026.07.06]: https://github.com/jrg94/portfolio-project/compare/v2026.01.07...v2026.07.06
 [2026.01.07]: https://github.com/jrg94/portfolio-project/compare/v2025.08.21...v2026.01.07
